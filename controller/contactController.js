@@ -34,7 +34,7 @@ const getContact= asyncHandler(async (req,res) =>{
 // @route PUT /api/contacts
 // @access public
 
-const UpdateContact= asyncHandler(sync (req,res) =>{
+const UpdateContact= asyncHandler(async (req,res) =>{
     res.status(201).json({message: `Create Contact for ${req.params.id}`});
 });
 

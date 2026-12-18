@@ -1,0 +1,71 @@
+CONTACT MANAGER BACKEND TASKS
+=============================
+
+COMPLETED
+---------
+[x] Set up the Express server.
+[x] Load environment variables with dotenv.
+[x] Add JSON request-body parsing.
+[x] Add development and production start scripts.
+[x] Add Nodemon for development.
+[x] Add Mongoose and MongoDB dependencies.
+[x] Create the MongoDB connection helper.
+[x] Register the contact API routes.
+[x] Create controller functions for the contact routes.
+[x] Add async controller handling with express-async-handler.
+[x] Add HTTP status constants.
+[x] Add centralized error-handler middleware.
+[x] Add documentation in README.md.
+
+
+TO DO
+-----
+[ ] Create the models directory.
+[ ] Create the Contact Mongoose model.
+[ ] Add name, email, and phone fields to the Contact model.
+[ ] Add timestamps to the Contact model.
+[ ] Implement GET /api/contacts to return all contacts.
+[ ] Implement POST /api/contacts to save a new contact.
+[ ] Implement GET /api/contacts/:id to return one contact.
+[ ] Implement PUT /api/contacts/:id to update a contact.
+[ ] Implement DELETE /api/contacts/:id to delete a contact.
+[ ] Validate required fields and reject empty values.
+[ ] Validate email format.
+[ ] Validate phone format.
+[ ] Validate MongoDB ObjectIds.
+[ ] Return 404 when a contact does not exist.
+[ ] Return the correct HTTP status for every response.
+[ ] Fix the error middleware to set the HTTP status explicitly.
+[ ] Hide stack traces in production responses.
+[ ] Handle Mongoose validation and cast errors.
+[ ] Add a fallback 404 route for unknown URLs.
+[ ] Rename UpdateContact to updateContact.
+[ ] Correct inaccurate route comments in the controller.
+[ ] Fix the server startup log message.
+[ ] Decide whether the direct mongodb dependency is required.
+[ ] Create a .gitignore file.
+[ ] Add node_modules, .env, and coverage to .gitignore.
+[ ] Create and configure a local .env file.
+[ ] Start the server only after the database connection succeeds.
+[ ] Add automated API tests.
+[ ] Test successful CRUD operations.
+[ ] Test validation failures.
+[ ] Test invalid IDs.
+[ ] Test missing contacts.
+[ ] Test unknown routes.
+[ ] Update README.md after implementing the CRUD operations.
+
+
+RECOMMENDED ORDER
+-----------------
+1. Create .gitignore and configure .env.
+2. Create the Contact Mongoose model.
+3. Implement the create-contact endpoint.
+4. Implement the get-all-contacts endpoint.
+5. Implement the get-single-contact endpoint.
+6. Implement the update-contact endpoint.
+7. Implement the delete-contact endpoint.
+8. Complete validation and error handling.
+9. Add the fallback 404 route.
+10. Add and run automated tests.
+11. Update the README with the final behavior.

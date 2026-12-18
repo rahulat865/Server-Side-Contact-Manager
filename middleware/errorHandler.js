@@ -5,23 +5,21 @@ const errorHandler = (err , req , res , next) => {
         case constants.VALIDATION_ERROR:
             res.json({ title : "validation failed " , message: err.message , stackTrace : err.stack});
             break;
-            case constants.NOT_FOUND:
-                 res.json({ title : "Not found" , message: err.message , stackTrace : err.stack});
-                 
+        case constants.NOT_FOUND:
+            res.json({ title : "Not found" , message: err.message , stackTrace : err.stack});
+            break;
         case constants.UNAUTHORIZED:
-                 res.json({ title : "unauthorized" , message: err.message , stackTrace : err.stack});
-                 
-
-       case constants.FORBIDDEN:
-                 res.json({ title : "forbidden" , message: err.message , stackTrace : err.stack});
-
-        
-
+            res.json({ title : "unauthorized" , message: err.message , stackTrace : err.stack});
+            break;
+        case constants.FORBIDDEN:
+            res.json({ title : "forbidden" , message: err.message , stackTrace : err.stack});
+            break;
         case constants.SERVER_ERROR:
-                 res.json({ title : "server-error" , message: err.message , stackTrace : err.stack});
-                 default:
-                    console.log("No error, all good");
-                    break;             
+            res.json({ title : "server-error" , message: err.message , stackTrace : err.stack});
+            break;
+        default:
+            console.log("No error, all good");
+            break;
 
 
 

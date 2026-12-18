@@ -1,10 +1,17 @@
 const express = require("express");
-const errorHandler = require("./middleware/errorhandler");
-const dotenv = require("dotenv").config();
+const path = require("path");
+require("dotenv").config({
+    path: path.join(__dirname, ".env"),
+    override: true,
+});
+const connectDB = require("./config/db");
+const errorHandler = require("./middleware/errorHandler");
 
 const app = express();
 
 const port = process.env.PORT || 5000;
+
+connectDB();
 
 app.use(express.json()); // to accept json data from the body of the request
 app.use("/api/contacts" , require("./routes/contactroutes"));
